@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel = "stylesheet" href="spliceplayground.css"/>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"/>
+
+</head>
+<body>
+    <div class="splicebackground">
+        <div class="row">
+            <h1 class="col-12 headingclass text-center">Splice Playground</h1>
+        <div class="col-4 mt-4 mb-4 pt-4 pb-4 text-center">
+           
+            <p class =" text">START INDEX</p>
+            <input type="text" id="input1" class="input1class text-center" placeholder="1"/>
+
+        </div>
+        <div class="col-4 mt-4 mb-4 pt-4 pb-4 text-center">
+           
+            <p class="text">DELETE COUNT</p>
+            <input type="text" id="input2" class="inputclass text-center" placeholder="0"/>
+
+        </div>
+        <div class="col-4 mt-4 mb-4 pt-4 pb-4 text-center">
+           
+            <p class =" text">ITEM TO ADD</p>
+            <input type="text" id="input3" class="inputclass text-center" placeholder="0"/>
+
+        </div>
+        <div class="col-12 pd-3 mt-3 mb-3 text-center">
+        <button class = "btn btn-primary pd-3 " id =" buttonid" onclick="splice()">splice</button>
+        </div>
+        
+          <h2 class="headingclass col-12 mt-3 mb-3 text-center ">Updated array </h2>
+          <div class="col-12 text-center spancontainer p-5">
+          <span class="spanclass" id="spanid"></span>
+        </div>
+
+        </div>
+    </div>
+    <script src="spliceplayground.js"></script>
+</body>
+</html>

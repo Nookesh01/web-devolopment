@@ -1,0 +1,15 @@
+.vrfeatures{
+    color:#7b8794;
+    background-color:white;
+    padding : 5px;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color:#1f2933;
+
+}
+.image{
+    width: 60px;
+    length: 80px;
+}

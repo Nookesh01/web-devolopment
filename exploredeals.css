@@ -1,0 +1,44 @@
+.exploresection{
+    background-color: white;
+    padding-top: 3px;
+    padding-bottom:3px;
+    height:100%;
+}
+h1{
+    font-size:large;
+    color: black;
+    font-style: italic;
+    font-size: xx-large;
+}
+h3{
+    font-size:small;
+    color: black;
+    font-style: italic;
+    font-weight: bold;
+}
+.image{
+    
+    width:90%;
+    border-radius:15px;
+    margin: 3px;
+}
+.image1{
+    
+    width:90%;
+    margin: 3px;
+}
+.card2-img{
+    height:90%;
+    width:90%;
+    border-radius:8px;
+    margin:5px;
+    padding:5px;
+}
+.card{
+    border-radius: 16px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.anchortag{
+    color:darkorange;
+}

@@ -1,0 +1,20 @@
+.trendingblock{
+    background-color: white;
+    padding:15px;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    margin-top:5px;
+    margin:bottom:5px;
+}
+.image{
+    border-radius: 5px;
+    margin-bottom: 5px;
+    width:100%;
+}
+.anchor{
+    color:black;
+    font weight: 14px; ;
+
+}

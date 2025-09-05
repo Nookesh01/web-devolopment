@@ -1,0 +1,50 @@
+.special-offer-section {
+    background-image: linear-gradient(to right, #f49541, #dd5d97);
+    length:100vh;
+    background-size: cover;
+}
+
+.special-offer-image {
+    width: 100%;
+}
+
+.special-offer-heading {
+    color: #ad2167;
+    font-family: "italic";
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.sub-heading {
+    color: white;
+    font-family: "roboto";
+    font-size: 20px;
+
+}
+
+span {
+    color: white;
+    font-weight: bold;
+}
+
+.heading-2 {
+    color: white;
+    font-family: "roboto";
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.span {
+    color: yellow;
+}
+
+.discription {
+    color: white;
+    font-family: "roboto";
+    font-size: 12px;
+    font-weight: 300;
+}
+
+.sbi-image {
+    width: 70%;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="todoapplication.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+</head>
+<body>
+    <div class="todo-bg-container">
+        <div class ="row">
+            <div class= "col-12">
+               <h1 class="todosheading">TOdos</h1> 
+               <h1 class="createtaskheading">Create <span class="spanclass">task</span> </h1>
+               <input type="text" id="userinputid" class="userinput" placeholder=" what needs to be done? ">
+               <button class="taskbutton" id="addtobutton">Add</button>
+               <h1 class="taskheading">My <span class="spanclass">Tasks</span></h1>
+               <ul class="to-do-items-container" id ="todoitemscontainer"></ul>
+
+             
+            </div>
+
+
+        </div>
+
+    </div>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    <script src="todoapplication.js"></script>
+</body>
+</html>
